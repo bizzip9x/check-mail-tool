@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Mail Checker Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2><i class="fa-solid fa-envelope-shield"></i> PRO MAIL MANAGER <span class="badge">ONLINE</span></h2>
+        </div>
+
+        <div class="input-section">
+            <textarea id="list" placeholder="Định dạng: email|password (Mỗi dòng một tài khoản)"></textarea>
+            <div class="actions">
+                <button id="checkBtn" class="btn-run"><i class="fa-solid fa-play"></i> Bắt đầu Check</button>
+            </div>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Email</th>
+                        <th>Trạng thái</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="result"></tbody>
+            </table>
+        </div>
+    </div>
+
+ <div id="mailModal" class="modal">
+    <div class="modal-content-full">
+        <div class="modal-header">
+            <h3 id="modalTitle">Hòm thư</h3>
+            <span class="close-modal">&times;</span>
+        </div>
+        <div class="tool-container">
+            <div class="mail-sidebar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="mailSearch" placeholder="Tìm kiếm tiêu đề, người gửi..." onkeyup="filterMails()">
+                </div>
+                <div id="mailListSidebar" class="mail-list-items">
+                    </div>
+            </div>
+
+            <div class="mail-preview">
+                <div id="mailPreviewHeader" class="preview-header">
+                    <p style="color: #888; text-align: center; margin-top: 50px;">Chọn một thư để xem nội dung chi tiết</p>
+                </div>
+                <div id="mailPreviewBody" class="preview-body">
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
